@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.lock
+*.log
+paper/ui/node_modules/
+paper/ui/dist/
+work/paper/

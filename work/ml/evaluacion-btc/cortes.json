@@ -1,0 +1,37 @@
+{
+  "fuente": "API p\u00fablica MEXC Spot /api/v3/klines",
+  "observado_utc": "2026-11-26T04:18:28.620883+00:00",
+  "frecuencia": "1d UTC",
+  "activo_principal": "BTCUSDT",
+  "simbolos": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "te_incluido_en_desarrollo": false,
+  "sha256_desarrollo": {
+    "BTCUSDT/TR.csv": "34aec7b96b7b27c4d52a38887c53ed3d900f3717c5928a169f56abe87f82f248",
+    "BTCUSDT/VA.csv": "d9b4b2ecd32dddb71184ab05fe2a8aee283df9f47af34258227037d46adbdea2",
+    "ETHUSDT/TR.csv": "2760e3c37f59b680fdd07e6373d0dbf9bfd407813ccbb244f31d3fda6b755e92",
+    "ETHUSDT/VA.csv": "a4570bbafc4b8f6e731eaca1bff48d3a804ab551af44271e68b45e5268f78e7d",
+    "SOLUSDT/TR.csv": "a55a0151ef30302a197773f5f745b60887bff8fbb456c50c3db497f4284a2a15",
+    "SOLUSDT/VA.csv": "02788ccbe3834e88a1d43227eb7aeb915c0ac6cf6e2b851b7a2b51863b4dbb90"
+  },
+  "particiones": {
+    "TR": {
+      "desde": "2021-01-22",
+      "hasta": "2025-02-22",
+      "cantidad": 1493
+    },
+    "VA": {
+      "desde": "2025-02-23",
+      "hasta": "2026-01-08",
+      "cantidad": 320
+    },
+    "TE": {
+      "desde": "2026-01-09",
+      "hasta": "2026-11-25",
+      "cantidad": 321
+    }
+  }
+}

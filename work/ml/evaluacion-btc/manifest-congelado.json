@@ -1,0 +1,28 @@
+{
+  "sha256_desarrollo": "6bfd3f4b5162fab71b36398b2902a42fafb1c14346305955e09c2e4bde38e1c7",
+  "umbral": 0.002,
+  "hora_utc": 1,
+  "semillas": [
+    31,
+    47,
+    73,
+    89,
+    101
+  ],
+  "tensorflow": "2.21.0",
+  "artefactos": {
+    "PROTOCOLO_FINAL_BTC_MEXC.md": "1d2862633f6f44ea8802f792ddb041e78c19dd3cbe5adf14120233689a765472",
+    "escala.npz": "99205e6f138e821a5a6c153218bb24b33209da49c16195096bcb28040a593920",
+    "lstm_101.keras": "6a236bdad935bb261982fd6c9736e17b87663331260fce0eb0cb4a5accd5a1b2",
+    "lstm_31.keras": "ca30ad047df3d3aaa03c89b191cd94b9b93549ab9f05ff66f0d1aab5d2abace3",
+    "lstm_47.keras": "50c793ad35f226b1df05cc3247f5c59a29c5646700c62d0b1f766011c97c33a7",
+    "lstm_73.keras": "811b5328698b4a832b5be8e8c8e6d28644d209ed3e396824428cad57389629e4",
+    "lstm_89.keras": "673a3054044f50e54adfd35aa5e50c5018e1eb9e5ce133c33147642d5bd41228"
+  },
+  "comprobacion_va": {
+    "rmse": 0.02183802683848333,
+    "mae": 0.01570529569498471,
+    "acierto_direccional": 0.5125,
+    "cambios": 12
+  }
+}

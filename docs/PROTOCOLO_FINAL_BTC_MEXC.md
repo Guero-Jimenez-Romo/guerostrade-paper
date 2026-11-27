@@ -1,0 +1,11 @@
+# Evaluación final simulada de BTCUSDT en MEXC Spot
+
+Fijado el 25 de noviembre de 2026 con resultados de TR y VA.
+
+Se evalúan 321 objetivos diarios de BTCUSDT, 2026-01-09 a 2026-11-25 UTC. Se usan los cinco modelos LSTM de 16 unidades, semillas 31, 47, 73, 89 y 101, entrenados con 20 retornos diarios de BTCUSDT, ETHUSDT y SOLUSDT en TR. Cada red recibe 840 actualizaciones. Se usa la media aritmética en doble precisión de los cinco pronósticos. El escalador y los pesos se guardan antes de acceder a la reserva. Desarrollo y artefactos se identifican por SHA-256.
+
+A medianoche UTC se dispone del cierre diario de la sesión previa. Si el pronóstico supera +0,20 %, la posición objetivo es larga al 100 %. En otro caso es efectivo. Se simulan los cambios con la apertura de la vela Spot de las 01:00 UTC del día objetivo, que es la primera hora posterior al cierre de las dos verificadas en VA. Capital 50 000 USDT. Comisión de 0,05 % por lado como escenario principal y 0,10 % por lado como sensibilidad, sin deslizamiento adicional. Se liquida al último cierre diario con comisión. Comprar y mantener entra a las 01:00 UTC del primer día, usa los mismos costos y liquida al mismo cierre. Efectivo es la segunda referencia. Si falta una apertura horaria exigida, se suspende el cálculo hasta disponer de evidencia verificable para esa misma hora.
+
+Métricas predictivas: RMSE principal, MAE y acierto direccional complementarios. Se comparará contra retorno cero y las cuatro regresiones ya definidas (individual y compartida, con y sin indicadores), ajustadas exclusivamente con el TR identificado en el ZIP. Métricas económicas: retorno neto principal, caída máxima sobre cierres diarios, número de compras y ventas, y costos. La regla muestra ventaja descriptiva si supera el retorno neto de comprar y mantener y efectivo. El error predictivo y el desempeño económico se interpretan por separado. No se derivan pruebas de significancia de este único tramo.
+
+Antes de acceder a TE se verifican el RMSE de VA y la misma serie de cambios de posición contra la evidencia registrada. La evaluación queda registrada una vez, sin elegir semillas, umbral u hora con resultados de TE. ETH y SOL aportan entrenamiento y contraste en VA. El protocolo final se limita a BTC. El proyecto sigue en modo simulado.

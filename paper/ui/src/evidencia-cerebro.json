@@ -1,0 +1,61 @@
+{
+  "prueba": {
+    "desde": "2026-01-09",
+    "hasta": "2026-11-25",
+    "cantidad": 321
+  },
+  "lstm": {
+    "rmse": 0.02369768173431163,
+    "mae": 0.016350487352476302,
+    "acierto_direccional": 0.48909657320872274
+  },
+  "referencia": {
+    "rmse": 0.0236907158142349,
+    "mae": 0.016203800918590434,
+    "acierto_direccional": null
+  },
+  "ejemplos": [
+    {
+      "fecha": "2025-02-27",
+      "precio": 84742.38,
+      "pronostico": 0.002996060741133988,
+      "ollama": {
+        "aprobar": true,
+        "estado": "ok",
+        "modelo": "qwen2.5:0.5b"
+      },
+      "acciones": {
+        "con_llm": [
+          "comprar"
+        ],
+        "pasiva": [
+          "mantener"
+        ],
+        "sin_llm": [
+          "comprar"
+        ]
+      }
+    },
+    {
+      "fecha": "2025-02-23",
+      "precio": 96643.46,
+      "pronostico": -0.0022751851007342338,
+      "ollama": {
+        "aprobar": true,
+        "estado": "ok",
+        "modelo": "qwen2.5:0.5b"
+      },
+      "acciones": {
+        "con_llm": [
+          "mantener"
+        ],
+        "pasiva": [
+          "comprar"
+        ],
+        "sin_llm": [
+          "mantener"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "simbolo": "BTCUSDT",
+  "TE": {
+    "desde": "2026-01-09",
+    "hasta": "2026-11-25",
+    "cantidad": 321
+  },
+  "VA_reproducida": {
+    "rmse": 0.02183802683848333,
+    "mae": 0.01570529569498471,
+    "acierto_direccional": 0.5125,
+    "cambios": 12
+  },
+  "prediccion": {
+    "lstm": {
+      "rmse": 0.02369768173431163,
+      "mae": 0.016350487352476302,
+      "acierto_direccional": 0.48909657320872274
+    },
+    "cero": {
+      "rmse": 0.0236907158142349,
+      "mae": 0.016203800918590434,
+      "acierto_direccional": null
+    },
+    "lineal_individual_rezagos": {
+      "rmse": 0.024267116439218233,
+      "mae": 0.016827928910663027,
+      "acierto_direccional": 0.45482866043613707
+    },
+    "lineal_individual_indicadores": {
+      "rmse": 0.024216412400686376,
+      "mae": 0.016828315705652082,
+      "acierto_direccional": 0.4454828660436137
+    },
+    "lineal_compartida_rezagos": {
+      "rmse": 0.024011384532916135,
+      "mae": 0.016656262678416547,
+      "acierto_direccional": 0.4766355140186916
+    },
+    "lineal_compartida_indicadores": {
+      "rmse": 0.023832321933263526,
+      "mae": 0.01651801619734147,
+      "acierto_direccional": 0.5046728971962616
+    }
+  },
+  "simulacion": {
+    "0.0005": {
+      "lstm": {
+        "rendimiento": -0.28025397406338826,
+        "caida": 0.2977602929558516,
+        "operaciones": 10,
+        "costos": 210.65412327093694,
+        "patrimonio_final": 35987.301296830585
+      },
+      "comprar_y_mantener": {
+        "rendimiento": -0.33843683015307224,
+        "caida": 0.3952428033204137,
+        "operaciones": 2,
+        "costos": 41.53485916951107,
+        "patrimonio_final": 33078.15849234639
+      },
+      "efectivo": {
+        "rendimiento": 0.0,
+        "caida": 0.0,
+        "operaciones": 0,
+        "costos": 0.0,
+        "patrimonio_final": 50000.0
+      }
+    },
+    "0.001": {
+      "lstm": {
+        "rendimiento": -0.28384372443252215,
+        "caida": 0.30091301179116303,
+        "operaciones": 10,
+        "costos": 420.2970473050994,
+        "patrimonio_final": 35807.81377837389
+      },
+      "comprar_y_mantener": {
+        "rendimiento": -0.33909806303709356,
+        "caida": 0.3952428033204137,
+        "operaciones": 2,
+        "costos": 83.02822497321844,
+        "patrimonio_final": 33045.096848145324
+      },
+      "efectivo": {
+        "rendimiento": 0.0,
+        "caida": 0.0,
+        "operaciones": 0,
+        "costos": 0.0,
+        "patrimonio_final": 50000.0
+      }
+    }
+  },
+  "aperturas_0100_utc": {
+    "2026-01-09": 91289.87,
+    "2026-02-01": 78900.33,
+    "2026-02-07": 69960.8,
+    "2026-02-10": 69842.0,
+    "2026-02-19": 66446.49,
+    "2026-06-03": 66937.4,
+    "2026-06-14": 64559.64,
+    "2026-08-23": 77297.77,
+    "2026-08-24": 77679.29,
+    "2026-11-14": 68334.39
+  }
+}

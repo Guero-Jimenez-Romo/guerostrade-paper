@@ -1,0 +1,208 @@
+{
+  "origen": "MEXC Spot BTCUSDT",
+  "modo": "replay_va",
+  "filas": [
+    {
+      "fecha": "2025-02-23",
+      "emision_utc": "2025-02-23T00:00:00Z",
+      "ejecucion_utc": "2025-02-23T01:00:00Z",
+      "precio": 96643.46,
+      "marca_cierre": 96258.0,
+      "pronostico": -0.0022751851007342338
+    },
+    {
+      "fecha": "2025-02-24",
+      "emision_utc": "2025-02-24T00:00:00Z",
+      "ejecucion_utc": "2025-02-24T01:00:00Z",
+      "precio": 96247.35,
+      "marca_cierre": 91552.88,
+      "pronostico": -0.0022591110318899155
+    },
+    {
+      "fecha": "2025-02-25",
+      "emision_utc": "2025-02-25T00:00:00Z",
+      "ejecucion_utc": "2025-02-25T01:00:00Z",
+      "precio": 91857.29,
+      "marca_cierre": 88680.39,
+      "pronostico": -0.001878159586340189
+    },
+    {
+      "fecha": "2025-02-26",
+      "emision_utc": "2025-02-26T00:00:00Z",
+      "ejecucion_utc": "2025-02-26T01:00:00Z",
+      "precio": 88150.01,
+      "marca_cierre": 84250.08,
+      "pronostico": -0.0003193366574123502
+    },
+    {
+      "fecha": "2025-02-27",
+      "emision_utc": "2025-02-27T00:00:00Z",
+      "ejecucion_utc": "2025-02-27T01:00:00Z",
+      "precio": 84742.38,
+      "marca_cierre": 84708.57,
+      "pronostico": 0.002996060741133988
+    },
+    {
+      "fecha": "2025-02-28",
+      "emision_utc": "2025-02-28T00:00:00Z",
+      "ejecucion_utc": "2025-02-28T01:00:00Z",
+      "precio": 84258.64,
+      "marca_cierre": 84349.94,
+      "pronostico": 0.0024891865439713003
+    },
+    {
+      "fecha": "2025-03-01",
+      "emision_utc": "2025-03-01T00:00:00Z",
+      "ejecucion_utc": "2025-03-01T01:00:00Z",
+      "precio": 83857.91,
+      "marca_cierre": 86064.54,
+      "pronostico": 0.0028986861230805515
+    },
+    {
+      "fecha": "2025-03-02",
+      "emision_utc": "2025-03-02T00:00:00Z",
+      "ejecucion_utc": "2025-03-02T01:00:00Z",
+      "precio": 86026.61,
+      "marca_cierre": 94269.99,
+      "pronostico": 0.0023462033132091165
+    },
+    {
+      "fecha": "2025-03-03",
+      "emision_utc": "2025-03-03T00:00:00Z",
+      "ejecucion_utc": "2025-03-03T01:00:00Z",
+      "precio": 93314.88,
+      "marca_cierre": 86218.11,
+      "pronostico": -0.0023682407336309552
+    },
+    {
+      "fecha": "2025-03-04",
+      "emision_utc": "2025-03-04T00:00:00Z",
+      "ejecucion_utc": "2025-03-04T01:00:00Z",
+      "precio": 86046.44,
+      "marca_cierre": 87281.97,
+      "pronostico": 0.0035523657454177736
+    },
+    {
+      "fecha": "2025-03-05",
+      "emision_utc": "2025-03-05T00:00:00Z",
+      "ejecucion_utc": "2025-03-05T01:00:00Z",
+      "precio": 86800.35,
+      "marca_cierre": 90606.01,
+      "pronostico": 0.00013937042094767094
+    },
+    {
+      "fecha": "2025-03-06",
+      "emision_utc": "2025-03-06T00:00:00Z",
+      "ejecucion_utc": "2025-03-06T01:00:00Z",
+      "precio": 90046.34,
+      "marca_cierre": 89931.88,
+      "pronostico": -0.001118584955111146
+    },
+    {
+      "fecha": "2025-03-07",
+      "emision_utc": "2025-03-07T00:00:00Z",
+      "ejecucion_utc": "2025-03-07T01:00:00Z",
+      "precio": 85527.8,
+      "marca_cierre": 86801.74,
+      "pronostico": -0.0003440776839852333
+    },
+    {
+      "fecha": "2025-03-08",
+      "emision_utc": "2025-03-08T00:00:00Z",
+      "ejecucion_utc": "2025-03-08T01:00:00Z",
+      "precio": 86726.79,
+      "marca_cierre": 86222.45,
+      "pronostico": -0.0007359069772064686
+    },
+    {
+      "fecha": "2025-03-09",
+      "emision_utc": "2025-03-09T00:00:00Z",
+      "ejecucion_utc": "2025-03-09T01:00:00Z",
+      "precio": 86416.11,
+      "marca_cierre": 80734.29,
+      "pronostico": -0.0003403897397220135
+    },
+    {
+      "fecha": "2025-03-10",
+      "emision_utc": "2025-03-10T00:00:00Z",
+      "ejecucion_utc": "2025-03-10T01:00:00Z",
+      "precio": 81292.01,
+      "marca_cierre": 78591.22,
+      "pronostico": 0.0020575025118887424
+    },
+    {
+      "fecha": "2025-03-11",
+      "emision_utc": "2025-03-11T00:00:00Z",
+      "ejecucion_utc": "2025-03-11T01:00:00Z",
+      "precio": 77673.57,
+      "marca_cierre": 82933.0,
+      "pronostico": 0.004757624585181475
+    },
+    {
+      "fecha": "2025-03-12",
+      "emision_utc": "2025-03-12T00:00:00Z",
+      "ejecucion_utc": "2025-03-12T01:00:00Z",
+      "precio": 82765.53,
+      "marca_cierre": 83680.12,
+      "pronostico": -0.00015938328579068184
+    },
+    {
+      "fecha": "2025-03-13",
+      "emision_utc": "2025-03-13T00:00:00Z",
+      "ejecucion_utc": "2025-03-13T01:00:00Z",
+      "precio": 83444.88,
+      "marca_cierre": 81115.77,
+      "pronostico": 0.001649138517677784
+    },
+    {
+      "fecha": "2025-03-14",
+      "emision_utc": "2025-03-14T00:00:00Z",
+      "ejecucion_utc": "2025-03-14T01:00:00Z",
+      "precio": 81503.32,
+      "marca_cierre": 83983.2,
+      "pronostico": 0.002252223319374025
+    },
+    {
+      "fecha": "2025-03-15",
+      "emision_utc": "2025-03-15T00:00:00Z",
+      "ejecucion_utc": "2025-03-15T01:00:00Z",
+      "precio": 84297.13,
+      "marca_cierre": 84338.44,
+      "pronostico": 0.0009574542753398418
+    },
+    {
+      "fecha": "2025-03-16",
+      "emision_utc": "2025-03-16T00:00:00Z",
+      "ejecucion_utc": "2025-03-16T01:00:00Z",
+      "precio": 84253.52,
+      "marca_cierre": 82574.52,
+      "pronostico": 0.0015726542100310326
+    },
+    {
+      "fecha": "2025-03-17",
+      "emision_utc": "2025-03-17T00:00:00Z",
+      "ejecucion_utc": "2025-03-17T01:00:00Z",
+      "precio": 83054.91,
+      "marca_cierre": 84010.02,
+      "pronostico": 0.0009140581823885441
+    },
+    {
+      "fecha": "2025-03-18",
+      "emision_utc": "2025-03-18T00:00:00Z",
+      "ejecucion_utc": "2025-03-18T01:00:00Z",
+      "precio": 83790.24,
+      "marca_cierre": 82715.04,
+      "pronostico": 0.0002431528177112341
+    }
+  ],
+  "sha256_desarrollo": "6bfd3f4b5162fab71b36398b2902a42fafb1c14346305955e09c2e4bde38e1c7",
+  "pesos": {
+    "PROTOCOLO_FINAL_BTC_MEXC.md": "1d2862633f6f44ea8802f792ddb041e78c19dd3cbe5adf14120233689a765472",
+    "escala.npz": "99205e6f138e821a5a6c153218bb24b33209da49c16195096bcb28040a593920",
+    "lstm_101.keras": "6a236bdad935bb261982fd6c9736e17b87663331260fce0eb0cb4a5accd5a1b2",
+    "lstm_31.keras": "ca30ad047df3d3aaa03c89b191cd94b9b93549ab9f05ff66f0d1aab5d2abace3",
+    "lstm_47.keras": "50c793ad35f226b1df05cc3247f5c59a29c5646700c62d0b1f766011c97c33a7",
+    "lstm_73.keras": "811b5328698b4a832b5be8e8c8e6d28644d209ed3e396824428cad57389629e4",
+    "lstm_89.keras": "673a3054044f50e54adfd35aa5e50c5018e1eb9e5ce133c33147642d5bd41228"
+  }
+}
